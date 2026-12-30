@@ -1,0 +1,13 @@
+{
+  "name": "dsh-upgrade-guard",
+  "version": "0.3.0",
+  "description": "DSH upgrade preflight: check profile plugin compatibility against a target DSH version, snapshot and roll back profile config.",
+  "type": "module",
+  "bin": {
+    "dsh-guard": "./guard.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/guard.test.mjs"
+  },
+  "license": "MIT"
+}
